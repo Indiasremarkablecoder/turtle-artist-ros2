@@ -1,0 +1,10 @@
+build/
+install/
+log/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.DS_Store
+.vscode/
+turtle_artist_run/

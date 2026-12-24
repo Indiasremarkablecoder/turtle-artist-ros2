@@ -1,0 +1,7 @@
+shape_server:
+  ros__parameters:
+    linear_speed: 2.0
+    angular_speed: 1.5
+    pen_r: 255
+    pen_g: 0
+    pen_b: 0
